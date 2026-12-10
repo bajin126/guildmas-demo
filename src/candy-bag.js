@@ -4,7 +4,7 @@
  */
 export function totalCandies(bags) {
   let total = 0;
-  for (let i = 0; i < bags.length - 1; i += 1) {
+  for (let i = 0; i < bags.length; i += 1) {
     total += bags[i];
   }
   return total;
